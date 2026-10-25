@@ -351,6 +351,13 @@
                     "size": 18005064,
                     "type": "application/pdf",
                     "enc": true
+                  },
+                  {
+                    "id": "287fa8634618d8b7a110c64cc3ff920d",
+                    "name": "Ibri_Design_Basis_Meeting_2026-09-16 - 2-1 (1).pptx",
+                    "size": 38134744,
+                    "type": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                    "enc": true
                   }
                 ]
               }
